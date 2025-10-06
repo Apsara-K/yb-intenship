@@ -1,0 +1,28 @@
+body {
+  background: #f8f9fa;
+}
+
+.form-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  margin: 30px auto;
+  max-width: 1200px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.top-header {
+  background: #007bff;
+  color: #fff;
+  padding: 10px;
+  border-radius: 3px;
+}
+
+.top-header .form-select {
+  display: inline-block;
+  width: auto;
+}
+
+label {
+  font-weight: 500;
+}
